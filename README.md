@@ -1,4 +1,4 @@
-# EduCrow
+# EduCrow Platform
 
 An interactive coding learning platform built with Astro, React, and Tailwind CSS. EduCrow provides a structured environment for learning programming through hands-on coding challenges, AI-assisted guidance, curated video tutorials, and quick-reference cheatsheets also.
 
@@ -119,3 +119,4 @@ npm run build
 - [ ] Mobile navigation menu (hamburger/drawer)
 - [ ] User progress tracking (problems solved, videos watched, streaks)
 - [ ] Community / discussion forum per problem
+- [ ] Offline off-loading of courses
